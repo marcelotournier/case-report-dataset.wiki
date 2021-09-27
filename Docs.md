@@ -1,4 +1,7 @@
 # How to Create multiple xmls from the master xml (old version)
+
+Based in code from https://github.com/marcelotournier/knowledge_discovery_WHP/blob/master/pubmed_parser.py
+
 ```python
 from xml.etree import ElementTree as ET
 
